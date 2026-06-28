@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Calculator</title>
+  <meta name="description" content="A clean, modern, and fully responsive basic calculator with keyboard support, smooth animations, and interactive controls.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts for modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="calculator-container">
+    <div class="calculator-card" role="application" aria-label="Simple Calculator">
+      <!-- Calculator Display Screen -->
+      <div class="calculator-display">
+        <div class="display-history" id="display-history" aria-live="polite"></div>
+        <div class="display-current" id="display-current" aria-live="polite">0</div>
+      </div>
+      
+      <!-- Calculator Buttons Grid -->
+      <div class="calculator-buttons">
+        <!-- Row 1 -->
+        <button class="btn btn-action" id="btn-clear" data-value="clear" aria-label="Clear">C</button>
+        <button class="btn btn-action" id="btn-backspace" data-value="backspace" aria-label="Backspace">⌫</button>
+        <button class="btn btn-action" id="btn-percent" data-value="percent" aria-label="Percentage">%</button>
+        <button class="btn btn-operator" id="btn-divide" data-value="divide" aria-label="Divide">÷</button>
+        
+        <!-- Row 2 -->
+        <button class="btn btn-num" data-value="7">7</button>
+        <button class="btn btn-num" data-value="8">8</button>
+        <button class="btn btn-num" data-value="9">9</button>
+        <button class="btn btn-operator" id="btn-multiply" data-value="multiply" aria-label="Multiply">×</button>
+        
+        <!-- Row 3 -->
+        <button class="btn btn-num" data-value="4">4</button>
+        <button class="btn btn-num" data-value="5">5</button>
+        <button class="btn btn-num" data-value="6">6</button>
+        <button class="btn btn-operator" id="btn-subtract" data-value="subtract" aria-label="Subtract">-</button>
+        
+        <!-- Row 4 -->
+        <button class="btn btn-num" data-value="1">1</button>
+        <button class="btn btn-num" data-value="2">2</button>
+        <button class="btn btn-num" data-value="3">3</button>
+        <button class="btn btn-operator" id="btn-add" data-value="add" aria-label="Add">+</button>
+        
+        <!-- Row 5 -->
+        <button class="btn btn-num btn-zero" data-value="0">0</button>
+        <button class="btn btn-num" data-value="decimal">.</button>
+        <button class="btn btn-equals" id="btn-equals" data-value="equals" aria-label="Equals">=</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
